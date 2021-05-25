@@ -1,5 +1,4 @@
 
-![](blob:https://web.whatsapp.com/3c72cde2-4ce0-499f-b3f4-56c44eaa6852)
 
 Esta es la wiki de nuestro Buscador de Hoteles.
 
