@@ -4,9 +4,9 @@
 
 
 ***
-                                                                          ** ¡¡Bienvenidos!!**
+                                                                     ¡¡Bienvenidos!!
 
-                                                             Esta es la wiki de nuestro Buscador de Hoteles.
+                                                       Esta es la wiki de nuestro Buscador de Hoteles.
 
 El objetivo de nuestro trabajo es crear un programa que permite al usuario registrarse y reservar una habitación en cualquiera de nuestros hoteles
 dependiendo de el día de llegada, el precio, el país y la ciudad, así como el número de días de la estancia.
