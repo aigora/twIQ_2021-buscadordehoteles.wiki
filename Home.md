@@ -4,7 +4,7 @@
 
 
 ***
-                                                      ¡¡Bienvenidos!!
+                                                        ¡¡Bienvenidos!!
 
                                        Esta es la wiki de nuestro Buscador de Hoteles.
 
