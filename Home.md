@@ -51,8 +51,10 @@ Una vez hecho lo anterior, el usuario accede a un segundo menú que le permite:
 
 4. La opción 'salir del programa', que se repetirá numerosas veces a lo largo del programa, permite al usuario salir del programa y que se guarden los datos de la memoria en el fichero correspondiente.
 
-5. Al pulsar la tecla 'a' en el segundo menú, accedemos a la sección de comentarios, donde, de forma anónima, el usuario puede leer las reseñas de otras personas (pulsando 1), o incluso escribir una para que otros la puedan leer (pulsando 2). Una vez escrito el mensaje, este pasa de la memoria al fichero Comentarios.txt, de forma que cuando se vuelva a abrir el programa, ese comentario pueda ser leído.
+5. El segundo menú ofrece las opciones de hacer reserva, buscar hoteles, borrar reserva, consultar reserva, acceder a la sección de comentarios o salir del programa.
+
+6. Al pulsar la tecla 'a' en el segundo menú, accedemos a la sección de comentarios, donde, de forma anónima, el usuario puede leer las reseñas de otras personas (pulsando 1), o incluso escribir una para que otros la puedan leer (pulsando 2). Una vez escrito el mensaje, este pasa de la memoria al fichero Comentarios.txt, de forma que cuando se vuelva a abrir el programa, ese comentario pueda ser leído.
 
 ![](https://github.com/aigora/twIQ_2021-buscadordehoteles/blob/master/images/secciondecomentarios.png)
 
-
+7. Como se puede ver en la imagen anterior, el menú secundario vuelve a aparecer al completar una acción, y seguirá haciéndolo hasta que se pulse la tecla 's' para salir del programa. Esto sucede con todas las opciones del menú secundario.
