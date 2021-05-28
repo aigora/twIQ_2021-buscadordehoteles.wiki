@@ -9,9 +9,9 @@
 ##                                       Esta es la wiki de nuestro Buscador de Hoteles.
 
 El objetivo de nuestro trabajo es crear un programa que permite al usuario registrarse y reservar una habitación en cualquiera de nuestros hoteles
-dependiendo de el día de llegada, el precio, el país y la ciudad, así como el número de días de la estancia.
+dependiendo de el día de llegada, el precio, el país y la ciudad, así como el número de días de su estancia.
 
-Además de hacer reservas, este programa también permite al usuario registrarse para consultar reservas previas, cancelarlas, e incluso leer y escribir cometarios de otros usuarios para consultar y compartir opiniones.
+Además de hacer reservas, este programa también permite al usuario registrarse para consultar reservas previas, buscar los hoteles que ofrece la aplicación, e incluso leer y escribir cometarios de otros usuarios para consultar y compartir opiniones.
 
 ## Funciones del programa
 
@@ -26,8 +26,6 @@ Una vez hecho lo anterior, el usuario accede a un segundo menú que le permite:
 * Buscar hoteles.
 
 * Escribir o leer comentarios.
-
-* Borrar reserva.
 
 * Consultar reserva.
 
@@ -61,23 +59,28 @@ Una vez hecho lo anterior, el usuario accede a un segundo menú que le permite:
 
 7. Como se puede ver en la imagen anterior, el menú secundario vuelve a aparecer al completar una acción, y seguirá haciéndolo hasta que se pulse la tecla 's' para salir del programa. Esto sucede con todas las opciones del menú secundario.
 
-![]()
-
 8. Si seleccionamos la letra r, accedemos a 'hacer una reserva', donde, el programa te pedirá un nombre (que no haya sido usado todavía) para hacer la reserva. Tras insertar un nombre correcto se le pedirá al usuario que inserte la fecha de llegada y de salida de su viaje. Cuando finalmente, el usuario pulse la tecla 's', la memoria de la reserva se guardará en el fichero Reserva.txt. De esta manera, cuando vuelva a iniciar el sistema podrá consultar la reserva hecha.
 
-![]()
+![](https://github.com/aigora/twIQ_2021-buscadordehoteles/blob/master/images/HacerUnaReserva.png)
 
 9. En la opción 'Consultar reserva', a la que se accede pulsando 'c', el programa pide al usuario el nombre con el que hizo la reserva, si no se encuentra el nombre, este te lo pedirá de nuevo. Cuando ya se introduce un nombre correcto el programa imprime la reserva hecha.
 
-![]()
+![](https://github.com/aigora/twIQ_2021-buscadordehoteles/blob/master/images/ConsultarReserva.png)
 
 10. La opción buscar hoteles, tecla 'h', permite al usuario navegar por el catálogo de hoteles que ofrece la aplicación. Primero se les presenta un menú de países, una vez seleccionado uno, aparecerá un menú de las ciudades del país seleccionado. Una vez elegida una ciudad, el programa imprime por pantalla una lista de hoteles con sus precios y números de referencia. A continuación se mostrará algunos ejemplos de ciudades de cada país.
 
-![]()
-![]()
-![]()
-![]()
+![](https://github.com/aigora/twIQ_2021-buscadordehoteles/blob/master/images/Espannya-madrid.png)
 
-11. Finalmente, ,la opción 'salir del programa', a la que se accede con la tecla 's', como se ha dicho antes, esta opción está siempre disponible para el usuario durante todo el programa. Una vez pulsamos la tecla, el programa nos imprime el mensaje 'Gracias por utilizar este programa' y procede a guardar todos los datos de la memoria en el fichero .txt correspondiente.
+![](https://github.com/aigora/twIQ_2021-buscadordehoteles/blob/master/images/Francia-paris.png)
 
-![]()
+![](https://github.com/aigora/twIQ_2021-buscadordehoteles/blob/master/images/Italia-Roma.png)
+
+![](https://github.com/aigora/twIQ_2021-buscadordehoteles/blob/master/images/Inglaterra-londres.png)
+
+![](https://github.com/aigora/twIQ_2021-buscadordehoteles/blob/master/images/Alemania-Berlin.png)
+
+![](https://github.com/aigora/twIQ_2021-buscadordehoteles/blob/master/images/Portugal-lisboa.png)
+
+11. Finalmente, ,la opción 'salir del programa', a la que se accede con la tecla 's', como se ha dicho antes, esta opción está siempre disponible para el usuario durante todo el programa. Una vez pulsamos la tecla, el programa nos imprime por pantalla el mensaje 'Gracias por utilizar este programa' y procede a guardar todos los datos de la memoria en el fichero .txt correspondiente.
+
+![](https://github.com/aigora/twIQ_2021-buscadordehoteles/blob/master/images/Salir-menu2.png)
