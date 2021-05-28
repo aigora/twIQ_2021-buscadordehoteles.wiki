@@ -50,3 +50,9 @@ Una vez hecho lo anterior, el usuario accede a un segundo menú que le permite:
 ![](https://github.com/aigora/twIQ_2021-buscadordehoteles/blob/master/images/inicio%20de%20sesi%C3%B3n.png)
 
 4. La opción 'salir del programa', que se repetirá numerosas veces a lo largo del programa, permite al usuario salir del programa y que se guarden los datos de la memoria en el fichero correspondiente.
+
+5. Al pulsar la tecla 'a' en el segundo menú, accedemos a la sección de comentarios, donde, de forma anónima, el usuario puede leer las reseñas de otras personas (pulsando 1), o incluso escribir una para que otros la puedan leer (pulsando 2). Una vez escrito el mensaje, este pasa de la memoria al fichero Comentarios.txt, de forma que cuando se vuelva a abrir el programa, ese comentario pueda ser leído.
+
+![](https://github.com/aigora/twIQ_2021-buscadordehoteles/blob/master/images/secciondecomentarios.png)
+
+
