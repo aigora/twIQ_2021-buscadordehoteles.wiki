@@ -31,7 +31,7 @@ Una vez hecho lo anterior, el usuario accede a un segundo menú que le permite:
 
 ## Diagrama de flujo
 
-![](https://github.com/aigora/twIQ_2021-buscadordehoteles/blob/master/images/diagramadeflujo.png)
+![](https://github.com/aigora/twIQ_2021-buscadordehoteles/blob/master/images/DiagramaDeFlujo.png)
 
 ## Modo de uso
 
